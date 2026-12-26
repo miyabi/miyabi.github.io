@@ -34,6 +34,7 @@ nav { gap: 24px; font-size: 15px; font-weight: 500 }
 nav a:hover, [aria-current], .links a:hover { color: var(--link) }
 nav a:last-child { border-left: 1px solid var(--line); padding-left: 24px }
 .hero {
+  position: relative;
   padding: 44px 5%;
   background: #111335 url(sky.svg) center / 100% 100% no-repeat;
   color: white;
@@ -79,4 +80,17 @@ footer { border-top: 1px solid var(--line); padding: 24px 0 36px; font-size: 14p
 @media (max-width: 500px) {
   nav { width: 100%; margin-bottom: 4px }
   nav a:last-child { margin-left: auto }
+}
+.hero::after {
+  content: "";
+  position: absolute;
+  right: 3%;
+  top: -5%;
+  width: 35%;
+  height: 78%;
+  background: url(constellation.svg) center / contain no-repeat;
+  pointer-events: none;
+}
+@media (max-width: 700px) {
+  .hero::after { top: auto; bottom: 20px; width: 56%; height: 92px; background-position: right center }
 }

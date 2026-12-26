@@ -6,7 +6,6 @@
     <radialGradient id="dawn">
       <stop stop-color="#64e6fb"/><stop offset=".42" stop-color="#0872da"/><stop offset=".76" stop-color="#812dbd" stop-opacity=".65"/><stop offset="1" stop-color="#aa45c6" stop-opacity="0"/>
     </radialGradient>
-    <radialGradient id="halo"><stop stop-color="white"/><stop offset="1" stop-color="#a4e6ff" stop-opacity="0"/></radialGradient>
     <pattern id="stars" width="211" height="155" patternUnits="userSpaceOnUse">
       <path stroke="#cfedff" opacity=".52" stroke-linecap="round" stroke-width="1.6" d="M18 42h.1M102 17h.1M164 112h.1M84 136h.1M129 64h.1M35 100h.1M197 53h.1"/>
     </pattern>
@@ -17,11 +16,4 @@
   <path d="M340 240Q452 194 514 207T665 184T836 205L960 225V240" fill="#3b41a3" opacity=".68"/>
   <path d="M497 240C635 146 660 266 798 182S923 175 960 163V240" fill="#21389c" opacity=".77"/>
   <path d="M0 206C221 252 282 177 431 215S661 181 738 205S889 220 960 179V240H0" fill="#121942" opacity=".75"/>
-  <path d="M620 90L684 119L748 84L812 118L876 49" fill="none" stroke="#d4e6ff" stroke-width="2" opacity=".72"/>
-  <g fill="white">
-    <circle cx="620" cy="90" r="4"/><circle cx="684" cy="119" r="5"/><circle cx="748" cy="84" r="5"/><circle cx="812" cy="118" r="5"/>
-    <circle cx="876" cy="49" r="41" fill="url(#halo)" opacity=".75"/>
-    <circle cx="876" cy="49" r="7"/>
-    <path d="M876 10l2 37 34 2-34 2-2 37-2-37-34-2 34-2z"/>
-  </g>
 </svg>

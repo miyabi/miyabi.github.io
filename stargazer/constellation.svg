@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="180 264 930 496">
+  <g transform="scale(1 1.023884)">
+    <path fill="none" stroke="#d6e6ff" stroke-width="6" opacity=".8" d="M240.0 583.59 L476.48 681.27 L629.35 565.85 L846.58 685.76 L930.0 438.0"/>
+    <defs><radialGradient id="opal" cx=".47" cy=".28" r=".76"><stop stop-color="#ffffff"/><stop offset=".8" stop-color="#efeff6"/><stop offset="1" stop-color="#fff"/></radialGradient></defs>
+    <circle fill="url(#opal)" cx="240.0" cy="583.59" r="13"/>
+    <circle fill="url(#opal)" cx="476.48" cy="681.27" r="14"/>
+    <circle fill="url(#opal)" cx="629.35" cy="565.85" r="15"/>
+    <circle fill="url(#opal)" cx="846.58" cy="685.76" r="14"/>
+    <defs><radialGradient id="glow"><stop stop-color="#fff"/><stop offset=".45" stop-color="#c5eaff" stop-opacity=".58"/><stop offset="1" stop-color="#a2d6ff" stop-opacity="0"/></radialGradient></defs>
+    <circle fill="url(#glow)" cx="930" cy="438" r="103"/>
+    <g fill="white" transform="translate(930 438) scale(.72)"><path transform="rotate(0)" d="M-7 0 L0 -170 L7 0 Z M-3 0 L-84 -84 L3 0 Z"/><path transform="rotate(90)" d="M-7 0 L0 -170 L7 0 Z M-3 0 L-84 -84 L3 0 Z"/><path transform="rotate(180)" d="M-7 0 L0 -170 L7 0 Z M-3 0 L-84 -84 L3 0 Z"/><path transform="rotate(270)" d="M-7 0 L0 -170 L7 0 Z M-3 0 L-84 -84 L3 0 Z"/><circle r="30"/></g>
+  </g>
+</svg>
