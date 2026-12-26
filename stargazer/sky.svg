@@ -20,12 +20,26 @@
     <pattern id="stars" width="211" height="155" patternUnits="userSpaceOnUse">
       <path stroke="#cfedff" opacity=".52" stroke-linecap="round" stroke-width="1.6" d="M18 42h.1M102 17h.1M164 112h.1M84 136h.1M129 64h.1M35 100h.1M197 53h.1"/>
     </pattern>
+    <linearGradient id="far" x2="1" y2=".2">
+      <stop stop-color="#652570"/><stop offset=".25" stop-color="#4b207e"/>
+      <stop offset=".5" stop-color="#392589"/><stop offset=".75" stop-color="#334ad4"/><stop offset="1" stop-color="#728cff"/>
+    </linearGradient>
+    <linearGradient id="middle" x2="1" y2=".2">
+      <stop stop-color="#161246"/><stop offset=".25" stop-color="#202074"/>
+      <stop offset=".5" stop-color="#2138aa"/><stop offset=".75" stop-color="#3747d6"/><stop offset="1" stop-color="#551caf"/>
+    </linearGradient>
+    <linearGradient id="near">
+      <stop stop-color="#111335"/><stop offset=".46" stop-color="#311552"/>
+      <stop offset=".69" stop-color="#161950"/><stop offset=".9" stop-color="#19398e"/><stop offset="1" stop-color="#391678"/>
+    </linearGradient>
   </defs>
   <path fill="url(#night)" d="M0 0h960v240H0z"/>
   <ellipse cx="825" cy="235" rx="435" ry="258" fill="url(#dawn)"/>
   <path fill="url(#spectrum)" mask="url(#horizon)" opacity=".83" d="M287 0h670v240H287z"/>
   <path fill="url(#stars)" d="M0 0h960v240H0z"/>
-  <path d="M340 240Q452 194 514 207T665 184T836 205L960 225V240" fill="#3b41a3" opacity=".68"/>
-  <path d="M497 240C635 146 660 266 798 182S923 175 960 163V240" fill="#21389c" opacity=".77"/>
-  <path d="M0 206C221 252 282 177 431 215S661 181 738 205S889 220 960 179V240H0" fill="#121942" opacity=".75"/>
+  <g stroke="#dddfff" stroke-opacity=".42" stroke-width="1.4">
+    <path fill="url(#far)" opacity=".6" d="M340 244Q393 215 436 218C563 222 592 181 659 184C720 187 781 231 928 217L995 205V244Z"/>
+    <path fill="url(#middle)" opacity=".7" d="M436 244C545 220 590 254 772 202C829 186 860 167 915 179C963 190 986 200 1036 200V244Z"/>
+    <path fill="url(#near)" opacity=".8" d="M-2 208C194 247 310 220 436 214C548 208 619 249 762 225C828 214 858 208 904 214Q977 224 1036 239V244H-2Z"/>
+  </g>
 </svg>
