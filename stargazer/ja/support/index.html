@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>サポート · Stargazer</title>
+<meta name="description" content="SSH接続の設定方法とよくある質問">
+<link rel="canonical" href="https://miyabi.github.io/stargazer/ja/support/">
+<link rel="alternate" hreflang="en" href="https://miyabi.github.io/stargazer/support/">
+<link rel="alternate" hreflang="ja" href="https://miyabi.github.io/stargazer/ja/support/">
+<link rel="alternate" hreflang="x-default" href="https://miyabi.github.io/stargazer/support/">
+<link rel="icon" href="/stargazer/icon.png">
+<link rel="stylesheet" href="/stargazer/style.css">
+</head>
+<body>
+<header>
+  <a class="brand" href="/stargazer/ja/"><img src="/stargazer/icon.png" alt="" width="46" height="46">Stargazer</a>
+  <nav aria-label="サイト内メニュー"><a href="/stargazer/ja/support/" aria-current="page">サポート</a><a href="/stargazer/ja/privacy/">プライバシー</a><a href="/stargazer/support/" lang="en" hreflang="en">English</a></nav>
+</header>
+<main>
+<div class="hero">
+  <p>Stargazer – Remote Vitals</p>
+  <h1>サポート</h1>
+  <p>macOS 14+</p>
+</div>
+<article>
+<p class="lead">macOS 14以降でStargazerを開くと、<strong>「このMac」</strong>の状態が表示されます。このMacの監視にアカウント登録やSSHの設定は必要ありません。</p>
+<h2>別のMacに接続する</h2>
+<ol>
+<li>監視したいMacで<strong>「システム設定」→「一般」→「共有」</strong>を開き、<a href="https://support.apple.com/ja-jp/guide/mac-help/mchlp1066/mac">リモートログイン</a>をオンにします。自分のアカウントでログインできるようにしてください。</li>
+<li>手元のMacで<strong>「Stargazer」→「設定」→「ホスト」→「アクセスを許可…」</strong>を開き、<code>~/.ssh</code>を選択します。フォルダが見つからない場合は、Shift＋Command＋Gを押してこのパスを入力します。既存のSSHファイルへの読み取り専用アクセスが許可されます。</li>
+<li>「SSHホストを追加」画面で<strong>「設定ガイド」</strong>を開き、パスワードの入力なしでSSH接続できることを確認します。初回接続時はホスト鍵のフィンガープリントを確認してください。接続テストでログインした後は、<code>exit</code>を入力して手元のMacに戻ります。</li>
+<li><strong>「SSHホスト」</strong>にホスト名、IPアドレス、またはSSHエイリアスを入力します。接続先のユーザ名が異なる場合は<code>user@host</code>の形式で指定します。<strong>「保存」</strong>を押し、ローカルネットワークへのアクセスを求められたら許可します。</li>
+</ol>
+<p>2台目以降は「リモートMac」の横の<strong>「＋」</strong>から追加します。アプリのメイン画面、<strong>「設定」→「メニューバー」</strong>、各ウィジェットで、それぞれ別のMacを選べます。</p>
+<h2>よくある質問</h2>
+<details><summary>SSHで接続できないときは？</summary>
+<p>接続先のMacがスリープしていないか、ネットワークにつながっているかを確認します。手元のMacの「ターミナル」で、<code>user@host</code>をStargazerに入力した接続先に置き換え、<code>ssh -o BatchMode=yes -o StrictHostKeyChecking=yes user@host whoami</code>を実行します。成功すると接続先のユーザ名が表示されます。</p>
+<p>失敗した場合はリモートログイン、ユーザ名、鍵の設定を確認してください。予期せずホスト鍵が変わった場合は、再接続の前に接続先の管理者に確認してください。ターミナルでは接続できる場合、StargazerのSSHフォルダの許可と、システム設定のローカルネットワークの許可を確認してから<strong>「再試行」</strong>を押します。</p></details>
+<details><summary>ウィジェットの情報が古いのはなぜ？</summary>
+<p>Stargazerは起動したままにしてください。アプリは約5秒ごとに測定しますが、ウィジェットの更新時刻はmacOSが決めます。オレンジ色の時計は測定から15分以上経過したことを示します。ウィジェットをクリックすると、アプリで最新の測定値を確認できます。</p>
+<p>表示するMacを変更するには、Controlキーを押しながらウィジェットをクリックし、「ウィジェットを編集」で<strong>「ホスト」</strong>を変更します。</p></details>
+<details><summary>一部の測定値が表示されないのはなぜ？</summary>
+<p>「このMac」には熱状態を表示します。各部の温度を表示できるのは、対応するセンサーとシステムツールを備えたリモートMacのみです。GPU使用率も機種やmacOSのバージョンによって取得できない場合があります。「—」は取得できなかった項目です。</p></details>
+<details><summary>ストレージの数値とバーが違うのはなぜ？</summary>
+<p>数値はホームフォルダがあるボリュームの空き容量、バーは使用済みの割合です。</p></details>
+<details><summary>監視を停止するには？</summary>
+<p>ウインドウを閉じても監視は続きます。すべての監視を停止するには、メニューバーから<strong>「Stargazerを終了」</strong>を選びます。特定のMacの監視をやめるには、<strong>「設定」→「ホスト」</strong>で対象のMacの横にある「−」を押します。SSHフォルダの許可は同じ画面の<strong>「アクセスを取り消す」</strong>で解除できます。</p></details>
+
+<section class="contact"><h2>使い方とお問い合わせ</h2>
+<p>アプリとmacOSのバージョン、問題が起きたときの操作、エラーメッセージをお知らせください。パスワードやSSH鍵は送らず、スクリーンショットからユーザ名やホスト名を隠してください。</p>
+<p><a href="mailto:support@mybdesign.com">support@mybdesign.com</a></p></section>
+</article>
+</main>
+<footer><span>© 2026 Masayuki Iwai</span><a href="/stargazer/ja/privacy/">プライバシー</a></footer>
+</body>
+</html>

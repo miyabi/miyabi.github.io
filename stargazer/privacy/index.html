@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy Policy · Stargazer</title>
+<meta name="description" content="How Stargazer handles your data and how to manage access.">
+<link rel="canonical" href="https://miyabi.github.io/stargazer/privacy/">
+<link rel="alternate" hreflang="en" href="https://miyabi.github.io/stargazer/privacy/">
+<link rel="alternate" hreflang="ja" href="https://miyabi.github.io/stargazer/ja/privacy/">
+<link rel="alternate" hreflang="x-default" href="https://miyabi.github.io/stargazer/privacy/">
+<link rel="icon" href="/stargazer/icon.png">
+<link rel="stylesheet" href="/stargazer/style.css">
+</head>
+<body>
+<header>
+  <a class="brand" href="/stargazer/"><img src="/stargazer/icon.png" alt="" width="46" height="46">Stargazer</a>
+  <nav aria-label="Main"><a href="/stargazer/support/">Support</a><a href="/stargazer/privacy/" aria-current="page">Privacy</a><a href="/stargazer/ja/privacy/" lang="ja" hreflang="ja">日本語</a></nav>
+</header>
+<main>
+<div class="hero">
+  <p>Stargazer – Remote Vitals</p>
+  <h1>Privacy Policy</h1>
+  <p><time datetime="2026-12-26">Last updated December 26, 2026</time></p>
+</div>
+<article>
+<p class="lead">Stargazer monitors Macs you choose. It does not send your readings, SSH credentials, or host list to the developer, advertisers, or analytics services.</p>
+
+<h2>What the app reads</h2>
+<p>On this Mac, Stargazer reads system activity and hardware information to show CPU and GPU usage, memory use, free storage, power, and thermal state. For remote monitoring, the app connects to the Macs you add using the SSH client included with macOS. It runs a monitoring script over that connection to read the same kinds of information, plus temperatures where available.</p>
+<p>Stargazer uses model information to display the right device icon. The app has no accounts, advertising, tracking, or third-party analytics.</p>
+
+<h2>SSH and network access</h2>
+<p>Remote monitoring requires read-only access to the <code>~/.ssh</code> folder you select. This permission covers the entire folder, including private keys. Stargazer reads host aliases from your configuration. The macOS SSH client uses your configuration, keys, and known hosts to authenticate and verify the remote Mac. Stargazer does not copy your private keys or store login passwords.</p>
+<p>Stargazer saves a macOS security-scoped bookmark so it can use that folder after you reopen the app. Local network access lets it connect to Macs on your network. The remote Mac may keep its own SSH connection logs.</p>
+
+<h2>Where data stays and for how long</h2>
+<p>Preferences, host details, and the folder bookmark are stored on the Mac running Stargazer. The app keeps a rolling five-minute history and writes a snapshot to a local container shared with its widgets. This includes host display names, icons, readings, connection status, and display settings. Widgets may show this information to anyone who can see your desktop.</p>
+<p>Quitting stops monitoring. The last saved snapshot can remain on disk until it is replaced. A widget may continue to display an older snapshot until macOS refreshes it.</p>
+
+<h2>How to remove data or revoke access</h2>
+<p>In <strong>Settings → Hosts</strong>, click the minus button beside a Mac and confirm removal. Stargazer removes the saved host and updates the widget snapshot. Choose <strong>Remove Access</strong> to delete the folder bookmark and stop all remote monitoring. This keeps your list of hosts and leaves your SSH files unchanged.</p>
+<p>To revoke local network access, open <strong>System Settings → Privacy &amp; Security → Local Network</strong> on macOS versions that provide this setting.</p>
+
+<h2>Support email and this website</h2>
+<p>If you email support, the developer uses your email address, message, and any attachments to answer your request. Correspondence is kept only as long as needed to handle the request. You can request deletion by email. Please leave out passwords, keys, and sensitive host details.</p>
+<p>This site uses GitHub Pages. GitHub logs visitors’ IP addresses for security. See <a href="https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages#data-collection">GitHub Pages data collection</a> and the <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub Privacy Statement</a>. This site adds no analytics or tracking scripts.</p>
+
+<section class="contact"><h2>Privacy questions and deletion requests</h2>
+<p>Email the developer about this policy or to request deletion of your support correspondence.</p>
+<p><a href="mailto:support@mybdesign.com">support@mybdesign.com</a></p></section>
+</article>
+</main>
+<footer><span>© 2026 Masayuki Iwai</span><a href="/stargazer/support/">Support</a></footer>
+</body>
+</html>

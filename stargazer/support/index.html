@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Support · Stargazer</title>
+<meta name="description" content="Connect a Mac over SSH and troubleshoot common issues.">
+<link rel="canonical" href="https://miyabi.github.io/stargazer/support/">
+<link rel="alternate" hreflang="en" href="https://miyabi.github.io/stargazer/support/">
+<link rel="alternate" hreflang="ja" href="https://miyabi.github.io/stargazer/ja/support/">
+<link rel="alternate" hreflang="x-default" href="https://miyabi.github.io/stargazer/support/">
+<link rel="icon" href="/stargazer/icon.png">
+<link rel="stylesheet" href="/stargazer/style.css">
+</head>
+<body>
+<header>
+  <a class="brand" href="/stargazer/"><img src="/stargazer/icon.png" alt="" width="46" height="46">Stargazer</a>
+  <nav aria-label="Main"><a href="/stargazer/support/" aria-current="page">Support</a><a href="/stargazer/privacy/">Privacy</a><a href="/stargazer/ja/support/" lang="ja" hreflang="ja">日本語</a></nav>
+</header>
+<main>
+<div class="hero">
+  <p>Stargazer – Remote Vitals</p>
+  <h1>Support</h1>
+  <p>macOS 14+</p>
+</div>
+<article>
+<p class="lead">Open Stargazer on macOS 14 or later to see <strong>This Mac</strong>. Local monitoring works without an account or SSH access.</p>
+<h2>Connect another Mac</h2>
+<ol>
+<li>On the Mac you want to monitor, go to <strong>System Settings → General → Sharing</strong>. Turn on <a href="https://support.apple.com/en-us/guide/mac-help/mchlp1066/mac">Remote Login</a> and allow your account to log in.</li>
+<li>On this Mac, go to <strong>Stargazer → Settings → Hosts</strong>. Click <strong>Allow Access…</strong> and select <code>~/.ssh</code>. If the folder is hidden, press Shift-Command-G and enter that path. This gives Stargazer read-only access to your existing SSH files.</li>
+<li>In the Add SSH Host window, open <strong>Setup Guide</strong> to check that SSH works without a password prompt. Verify the remote host’s key fingerprint on the first connection. If you log in to test the connection, type <code>exit</code> to return to this Mac.</li>
+<li>Enter a hostname, IP address, or SSH alias in <strong>SSH Host</strong>. Use <code>user@host</code> if your username differs on the remote Mac. Click <strong>Save</strong> and allow local network access if prompted.</li>
+</ol>
+<p>For another Mac, click <strong>+</strong> next to Remote Macs. Choose a host separately in the dashboard, in <strong>Settings → Menu Bar</strong>, and in each widget.</p>
+<h2>Troubleshooting</h2>
+<details><summary>SSH won’t connect</summary>
+<p>Check that the remote Mac is awake and reachable. In Terminal on this Mac, replace <code>user@host</code> with the same destination you entered in Stargazer and run <code>ssh -o BatchMode=yes -o StrictHostKeyChecking=yes user@host whoami</code>. It should print your remote username.</p>
+<p>If it fails, check Remote Login, the account name, and your key setup. If the host key changed unexpectedly, verify it with the Mac’s owner before reconnecting. If Terminal works, check SSH Folder access in Stargazer and Local Network permission in System Settings, then click <strong>Retry</strong>.</p></details>
+<details><summary>Why is the widget showing an old reading?</summary>
+<p>Keep Stargazer running. The app samples about every five seconds, but macOS schedules widget refreshes. An orange clock means the reading is at least 15 minutes old. Click the widget to open the dashboard for the latest readings.</p>
+<p>To monitor a different Mac, Control-click the widget, choose Edit Widget, then change <strong>Host</strong>.</p></details>
+<details><summary>Why are some readings missing?</summary>
+<p>This Mac reports thermal state. Individual temperatures are available only on remote Macs with supported sensors and system tools. GPU readings also depend on the hardware and macOS version. A dash indicates an unavailable reading.</p></details>
+<details><summary>Why do the storage number and bar look different?</summary>
+<p>The number shows free space on the volume containing the home folder. The bar shows the proportion already used.</p></details>
+<details><summary>How do I stop monitoring?</summary>
+<p>Closing the window leaves Stargazer running. Choose <strong>Quit Stargazer</strong> from the menu bar to stop monitoring. To stop monitoring one Mac, use the minus button in <strong>Settings → Hosts</strong>. To revoke SSH folder access, choose <strong>Remove Access</strong> there.</p></details>
+
+<section class="contact"><h2>Contact support</h2>
+<p>Include your Stargazer and macOS versions, what you tried, and the error message. Omit passwords and SSH keys. Hide usernames and hostnames in screenshots.</p>
+<p><a href="mailto:support@mybdesign.com">support@mybdesign.com</a></p></section>
+</article>
+</main>
+<footer><span>© 2026 Masayuki Iwai</span><a href="/stargazer/privacy/">Privacy</a></footer>
+</body>
+</html>

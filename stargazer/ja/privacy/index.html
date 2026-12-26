@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>プライバシーポリシー · Stargazer</title>
+<meta name="description" content="Stargazerが扱う情報とその管理方法">
+<link rel="canonical" href="https://miyabi.github.io/stargazer/ja/privacy/">
+<link rel="alternate" hreflang="en" href="https://miyabi.github.io/stargazer/privacy/">
+<link rel="alternate" hreflang="ja" href="https://miyabi.github.io/stargazer/ja/privacy/">
+<link rel="alternate" hreflang="x-default" href="https://miyabi.github.io/stargazer/privacy/">
+<link rel="icon" href="/stargazer/icon.png">
+<link rel="stylesheet" href="/stargazer/style.css">
+</head>
+<body>
+<header>
+  <a class="brand" href="/stargazer/ja/"><img src="/stargazer/icon.png" alt="" width="46" height="46">Stargazer</a>
+  <nav aria-label="サイト内メニュー"><a href="/stargazer/ja/support/">サポート</a><a href="/stargazer/ja/privacy/" aria-current="page">プライバシー</a><a href="/stargazer/privacy/" lang="en" hreflang="en">English</a></nav>
+</header>
+<main>
+<div class="hero">
+  <p>Stargazer – Remote Vitals</p>
+  <h1>プライバシーポリシー</h1>
+  <p><time datetime="2026-12-26">最終更新日 2026年12月26日</time></p>
+</div>
+<article>
+<p class="lead">Stargazerは、選択したMacの状態を監視します。測定値、SSH認証情報、ホスト一覧を開発者や広告・解析サービスに送信することはありません。</p>
+
+<h2>アプリが読み取る情報</h2>
+<p>このMacでは、CPU・GPU使用率、メモリ使用量、ストレージの空き容量、電源、熱状態を表示するため、システムの稼働状況とハードウェア情報を読み取ります。リモート監視では、macOS標準のSSHクライアントを通じて追加したMacに接続し、監視スクリプトを実行します。上記の情報に加え、取得できる場合は各部の温度も読み取ります。</p>
+<p>機種情報はデバイスのアイコンを表示するために使います。Stargazerにアカウント登録は不要です。広告やトラッキング、第三者による利用状況の解析は行いません。</p>
+
+<h2>SSHとネットワークへのアクセス</h2>
+<p>リモート監視には、選択した<code>~/.ssh</code>フォルダへの読み取り専用アクセスが必要です。許可の対象は、秘密鍵を含むフォルダ全体です。Stargazerは設定ファイルからホストの別名を読み取ります。macOSのSSHクライアントは、設定、鍵、既知のホスト情報を使って認証と接続先の確認を行います。Stargazerは秘密鍵を複製せず、ログインパスワードも保存しません。</p>
+<p>アプリを再起動した後も同じフォルダを使えるように、アクセス権を記録したmacOSのブックマークを保存します。ローカルネットワークへのアクセスは、ネットワーク上のMacへの接続に使います。接続先のMacにはSSHの接続記録が残る場合があります。</p>
+
+<h2>保存場所と保存期間</h2>
+<p>設定、ホスト情報、フォルダのブックマークは、Stargazerを実行しているMacに保存します。アプリは直近5分間の測定履歴を保持し、ウィジェットと共有するMac内の領域に、ホストの表示名、アイコン、測定値、接続状態、表示設定を保存します。デスクトップが見える人には、ウィジェットの情報も見えることがあります。</p>
+<p>アプリを終了すると監視は停止します。最後に保存したデータは次に書き換えられるまでMac内に残ることがあります。macOSがウィジェットを更新するまで、以前の情報が表示される場合があります。</p>
+
+<h2>情報の削除とアクセス許可の取り消し</h2>
+<p><strong>「設定」→「ホスト」</strong>で、対象のMacの横にある「−」を押して削除を確定すると、保存したホスト情報が削除され、ウィジェット用のデータも更新されます。<strong>「アクセスを取り消す」</strong>を選ぶと、フォルダのブックマークが削除され、すべてのリモート監視が停止します。ホスト一覧は残り、SSHのファイルは変更されません。</p>
+<p>対応するmacOSでは、<strong>「システム設定」→「プライバシーとセキュリティ」→「ローカルネットワーク」</strong>から通信の許可を取り消せます。</p>
+
+<h2>お問い合わせとこのサイトについて</h2>
+<p>メールでお問い合わせいただいた場合、開発者は返信と調査のためにメールアドレス、本文、添付ファイルを使用します。メールは対応に必要な期間のみ保管します。削除の依頼はメールで受け付けています。パスワード、鍵、機密性の高いホスト情報は送らないでください。</p>
+<p>このサイトはGitHub Pagesで公開しています。GitHubはセキュリティのために訪問者のIPアドレスを記録します。詳しくは<a href="https://docs.github.com/ja/pages/getting-started-with-github-pages/what-is-github-pages#data-collection">GitHub Pagesのデータ収集</a>と<a href="https://docs.github.com/ja/site-policy/privacy-policies/github-general-privacy-statement">GitHubのプライバシー声明</a>をご覧ください。このサイト独自のアクセス解析やトラッキングは行っていません。</p>
+
+<section class="contact"><h2>プライバシーに関するお問い合わせ</h2>
+<p>個人情報の取り扱いについてのご質問や、サポートメールの削除依頼は、下記の宛先にお送りください。</p>
+<p><a href="mailto:support@mybdesign.com">support@mybdesign.com</a></p></section>
+</article>
+</main>
+<footer><span>© 2026 Masayuki Iwai</span><a href="/stargazer/ja/support/">サポート</a></footer>
+</body>
+</html>

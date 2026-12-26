@@ -1,0 +1,82 @@
+* { box-sizing: border-box }
+:root {
+  color-scheme: light dark;
+  --paper: #fff;
+  --ink: #161932;
+  --soft: #505970;
+  --line: #dce1ee;
+  --wash: #f4f6fc;
+  --link: #1856c4;
+  font: 17px/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  color: var(--ink);
+  background: var(--paper);
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --paper: #0c1020;
+    --ink: #f4f6ff;
+    --soft: #bac3dc;
+    --line: #303950;
+    --wash: #161d34;
+    --link: #8ec1ff;
+  }
+}
+body { max-width: 1020px; padding: 0 32px; margin: auto }
+a { color: var(--link); text-underline-offset: .2em; text-decoration-thickness: 1px }
+a:hover { text-decoration-thickness: 2px }
+:focus-visible { outline: 3px solid var(--link); outline-offset: 4px }
+header, footer, nav, .brand { display: flex; align-items: center }
+header, footer { justify-content: space-between; gap: 16px }
+header { min-height: 84px }
+header a, .links a { text-decoration: none; color: inherit }
+.brand { gap: 6px; font-size: 21px; font-weight: 650; letter-spacing: -.04em; margin-left: -5px }
+nav { gap: 24px; font-size: 15px; font-weight: 500 }
+nav a:hover, [aria-current], .links a:hover { color: var(--link) }
+nav a:last-child { border-left: 1px solid var(--line); padding-left: 24px }
+.hero {
+  padding: 44px 5%;
+  background: #111335 url(sky.svg) center / 100% 100% no-repeat;
+  color: white;
+  border-radius: 24px;
+}
+.hero p { margin: 0; font-size: 15px; color: #d5e1ff; font-weight: 500 }
+h1, h2, p { margin: 0 }
+h1 { font-size: clamp(34px, 5vw, 56px); letter-spacing: -.045em; line-height: 1.16; margin: 8px 0 14px }
+:lang(ja) h1 { font-size: clamp(25px, 4vw, 42px); letter-spacing: -.035em }
+article { max-width: 720px; margin: 40px auto 64px }
+.lead { font-size: 21px; line-height: 1.55; letter-spacing: -.015em }
+h2 { font-size: 24px; line-height: 1.35; margin: 36px 0 12px; letter-spacing: -.025em }
+p + p, li + li { margin-top: 12px }
+ol { padding-left: 1.5em }
+li { padding-left: .35em }
+li::marker, .arrow { color: var(--link); font-weight: 600 }
+code { font: .9em ui-monospace, Menlo, monospace; overflow-wrap: anywhere }
+details { border-top: 1px solid var(--line); padding: 16px 0 }
+details:last-of-type { border-bottom: 1px solid var(--line) }
+summary { font-weight: 600; cursor: pointer }
+summary::marker { color: var(--link) }
+details p { margin-top: 10px; color: var(--soft) }
+.contact { background: var(--wash); border-radius: 18px; padding: 24px; margin-top: 36px }
+.contact h2 { margin-top: 0 }
+.contact a { overflow-wrap: anywhere }
+.links { display: grid; grid-template-columns: repeat(2, 1fr); gap: 18px; margin: 32px 0 }
+.links a { padding: 22px; background: var(--wash); border-radius: 16px; font-weight: 600; font-size: 19px }
+.links small { display: block; margin-top: 6px; color: var(--soft); font-weight: 400 }
+.arrow { float: right }
+footer { border-top: 1px solid var(--line); padding: 24px 0 36px; font-size: 14px; color: var(--soft); flex-wrap: wrap }
+@media (max-width: 700px) {
+  body { padding: 0 18px }
+  header { flex-wrap: wrap; gap: 6px; padding: 12px 0 }
+  nav { font-size: 14px; gap: 14px }
+  nav a:last-child { padding-left: 14px }
+  .hero { padding: 24px 20px 100px; background-size: 100% 100%, 145% 52%; background-position: center, right bottom; background-image: linear-gradient(#161c50 48%, transparent 59%), url(sky.svg) }
+  .links { grid-template-columns: 1fr }
+  article { margin: 26px auto 44px }
+  .lead { font-size: 19px }
+  :lang(ja) h1 { font-size: clamp(21px, 5.8vw, 34px) }
+  h2 { font-size: 22px }
+}
+@media (max-width: 500px) {
+  nav { width: 100%; margin-bottom: 4px }
+  nav a:last-child { margin-left: auto }
+}
