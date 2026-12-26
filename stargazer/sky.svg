@@ -38,8 +38,8 @@
   <path fill="url(#spectrum)" mask="url(#horizon)" opacity=".83" d="M287 0h670v240H287z"/>
   <path fill="url(#stars)" d="M0 0h960v240H0z"/>
   <g stroke="#dddfff" stroke-opacity=".42" stroke-width="1.4">
-    <path fill="url(#far)" opacity=".6" d="M340 244Q393 215 436 218C563 222 592 181 659 184C720 187 781 231 928 217L995 205V244Z"/>
-    <path fill="url(#middle)" opacity=".7" d="M436 244C545 220 590 254 772 202C829 186 860 167 915 179C963 190 986 200 1036 200V244Z"/>
-    <path fill="url(#near)" opacity=".8" d="M-2 208C194 247 310 220 436 214C548 208 619 249 762 225C828 214 858 208 904 214Q977 224 1036 239V244H-2Z"/>
+    <path fill="url(#far)" opacity=".6" d="M410 244Q510 209 600 218C671 225 689 181 726 184C760 187 795 231 878 217L985 195V244Z"/>
+    <path fill="url(#middle)" opacity=".7" d="M556 244C672 220 687 254 790 202C823 185 840 167 871 179C899 190 912 202 940 202Q966 202 990 193V244Z"/>
+    <path fill="url(#near)" opacity=".8" d="M-2 208C194 247 414 224 600 214C663 208 703 249 784 225C821 214 839 208 865 214Q918 227 969 244H-2Z"/>
   </g>
 </svg>
