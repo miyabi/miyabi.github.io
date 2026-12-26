@@ -6,12 +6,24 @@
     <radialGradient id="dawn">
       <stop stop-color="#64e6fb"/><stop offset=".42" stop-color="#0872da"/><stop offset=".76" stop-color="#812dbd" stop-opacity=".65"/><stop offset="1" stop-color="#aa45c6" stop-opacity="0"/>
     </radialGradient>
+    <linearGradient id="spectrum">
+      <stop stop-color="#c33dc4"/><stop offset=".21" stop-color="#ff497d"/>
+      <stop offset=".34" stop-color="#ff955a"/><stop offset=".44" stop-color="#ffe680"/>
+      <stop offset=".55" stop-color="#56e8b4"/><stop offset=".68" stop-color="#20ccff"/>
+      <stop offset=".82" stop-color="#3569ff"/><stop offset="1" stop-color="#9f3aff"/>
+    </linearGradient>
+    <radialGradient id="haze">
+      <stop stop-color="white"/><stop offset=".48" stop-color="white" stop-opacity=".64"/>
+      <stop offset="1" stop-color="white" stop-opacity="0"/>
+    </radialGradient>
+    <mask id="horizon"><ellipse cx="622" cy="227" rx="335" ry="146" fill="url(#haze)"/></mask>
     <pattern id="stars" width="211" height="155" patternUnits="userSpaceOnUse">
       <path stroke="#cfedff" opacity=".52" stroke-linecap="round" stroke-width="1.6" d="M18 42h.1M102 17h.1M164 112h.1M84 136h.1M129 64h.1M35 100h.1M197 53h.1"/>
     </pattern>
   </defs>
   <path fill="url(#night)" d="M0 0h960v240H0z"/>
   <ellipse cx="825" cy="235" rx="435" ry="258" fill="url(#dawn)"/>
+  <path fill="url(#spectrum)" mask="url(#horizon)" opacity=".83" d="M287 0h670v240H287z"/>
   <path fill="url(#stars)" d="M0 0h960v240H0z"/>
   <path d="M340 240Q452 194 514 207T665 184T836 205L960 225V240" fill="#3b41a3" opacity=".68"/>
   <path d="M497 240C635 146 660 266 798 182S923 175 960 163V240" fill="#21389c" opacity=".77"/>

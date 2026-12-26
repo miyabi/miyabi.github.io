@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="180 264 930 496">
   <g transform="scale(1 1.023884)">
-    <path fill="none" stroke="#d6e6ff" stroke-width="6" opacity=".8" d="M240.0 583.59 L476.48 681.27 L629.35 565.85 L846.58 685.76 L930.0 438.0"/>
+    <path fill="none" stroke="#d6e6ff" stroke-width="3" opacity=".8" d="M240.0 583.59 L476.48 681.27 L629.35 565.85 L846.58 685.76 L930.0 438.0"/>
     <defs><radialGradient id="opal" cx=".47" cy=".28" r=".76"><stop stop-color="#ffffff"/><stop offset=".8" stop-color="#efeff6"/><stop offset="1" stop-color="#fff"/></radialGradient></defs>
     <circle fill="url(#opal)" cx="240.0" cy="583.59" r="13"/>
     <circle fill="url(#opal)" cx="476.48" cy="681.27" r="14"/>
